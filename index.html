@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Search</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    position: relative;
+    height: 100vh;
+    background: url("Task no 6.jpeg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark Overlay */
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    position: relative;
+    text-align: center;
+    color: white;
+    width: 80%;
+    max-width: 900px;
+}
+
+.hero-content h1{
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Buttons Section */
+.top-buttons{
+    margin-bottom: 25px;
+}
+
+.top-buttons button{
+    padding: 10px 25px;
+    margin: 0 8px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.top-buttons button.active,
+.top-buttons button:hover{
+    background: white;
+    color: black;
+}
+
+/* Search Box */
+.search-box{
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.search-box select,
+.search-box input{
+    padding: 10px;
+    width: 200px;
+    border: none;
+    outline: none;
+}
+
+.search-box button{
+    background: #2e8b3c;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover{
+    background: #256d2f;
+}
+
+/* Bottom Links */
+.options{
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.options a{
+    color: #00aaff;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.options a:hover{
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width:768px){
+    .search-box{
+        flex-direction: column;
+    }
+
+    .search-box select,
+    .search-box input{
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Search properties for sale in Pakistan</h1>
+
+        <div class="top-buttons">
+            <button class="active">BUY</button>
+            <button>RENT</button>
+            <button>PROJECTS</button>
+        </div>
+
+        <div class="search-box">
+            <select>
+                <option>City</option>
+                <option>Peshawar</option>
+                <option>Lahore</option>
+                <option>Karachi</option>
+            </select>
+
+            <input type="text" placeholder="Location">
+
+            <button>FIND</button>
+        </div>
+
+        <div class="options">
+            <a href="#">More Options</a> |
+            <a href="#">Change Currency</a> |
+            <a href="#">Change Area Unit</a> |
+            <a href="#">Reset Search</a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
